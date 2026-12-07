@@ -1,11 +1,11 @@
 // Cloudflare Worker: принимает текст, вызывает Gemini, возвращает JSON.
 // Ключ хранится в секретах: wrangler secret put GEMINI_API_KEY
-const MODEL = "gemini-2.5-flash"; // проверь доступность на бесплатном тарифе в документации Gemini
+const MODEL = "gemini-3-flash-preview"; // проверь доступность на бесплатном тарифе в документации Gemini
 
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    const allowed = [env.ALLOWED_ORIGIN, "https://ramina-lop.github.io", "http://127.0.0.1:5500", "http://localhost:5500"];
+    const allowed = [env.ALLOWED_ORIGIN, "https://ramina-lop.github.io/ToDoList_tudasuda_sca25b/", "http://127.0.0.1:5500", "http://localhost:5500"];
     const cors = {
       "Access-Control-Allow-Origin": allowed.includes(origin) ? origin : env.ALLOWED_ORIGIN,
       "Access-Control-Allow-Methods": "POST, OPTIONS",
