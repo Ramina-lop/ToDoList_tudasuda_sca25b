@@ -1,5 +1,5 @@
 // tudasuda — весь фронтенд в одном модуле, разбит на небольшие функции.
-const WORKER_URL = ""; // ← вставь URL своего Worker (https://tudasuda-ai.XXX.workers.dev)
+const WORKER_URL = "https://tudasuda-ai.raminazununova0.workers.dev"; // ← URL Worker
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 

@@ -5,7 +5,7 @@ const MODEL = "gemini-2.5-flash"; // проверь доступность на 
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
-    const allowed = [env.ALLOWED_ORIGIN, "http://127.0.0.1:5500", "http://localhost:5500"];
+    const allowed = [env.ALLOWED_ORIGIN, "https://ramina-lop.github.io", "http://127.0.0.1:5500", "http://localhost:5500"];
     const cors = {
       "Access-Control-Allow-Origin": allowed.includes(origin) ? origin : env.ALLOWED_ORIGIN,
       "Access-Control-Allow-Methods": "POST, OPTIONS",
