@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tudasuda ★</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="box top">
+  <img src="assets/images/icone.jpeg" class="logo" alt="icone">
+  <div><h1>tudasuda ★</h1><p id="greeting">Привет! Пора разобраться с делами!</p></div>
+  <div class="weather"><b id="wTemp">…</b> <span id="wTip">Загружаю погоду</span><small>Open-Meteo · <span id="today"></span></small></div>
+  <button id="menuBtn" class="btn menu-btn" aria-label="Меню">☰</button>
+</header>
+<div class="layout">
+<aside class="box side" id="side">
+  <nav>
+    <button class="btn nav active" data-view="calendar">🐾 Календарь</button>
+    <button class="btn nav" data-view="categories">🐾 Разделы</button>
+    <button class="btn nav" data-view="overview">🐾 Итоги</button>
+  </nav>
+  <h3>Мои разделы</h3><div id="sideCats"></div>
+  <button class="btn" id="addCat">+ Свой раздел</button>
+  <div class="helper"><img src="assets/images/helper.jpg" alt="Помощница"><p id="bubble">Ты сегодня молодец!</p></div>
+  <button class="btn small" id="resetDemo">Демо-данные</button>
+</aside>
+<main>
+  <section class="box smart">
+    <h2>Что будем делать сегодня?</h2>
+    <textarea id="aiText" maxlength="500" placeholder="Купить кг картошки домой примерно на 120 сом сегодня вечером в 18:00..."></textarea>
+    <div class="row">
+      <button class="btn" id="micBtn">🎤</button>
+      <button class="btn pink" id="aiBtn">Добавить через AI!</button>
+      <button class="btn" id="manualBtn">Обычное добавление</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+  <section id="view-calendar" class="view">
+    <div class="cal-grid">
+      <div class="box"><div class="row between"><button class="btn small" id="prev">◀</button><h3 id="monthTitle"></h3><button class="btn small" id="next">▶</button></div><div id="calendar" class="calendar"></div></div>
+      <div class="box" id="agenda"></div>
+    </div>
+  </section>
+  <section id="view-categories" class="view" hidden><div class="box" id="catView"></div></section>
+  <section id="view-overview" class="view" hidden><div class="box" id="overviewView"></div></section>
+</main>
+</div>
+<footer class="box foot">tudasuda © 2026 · Ramina Zununova · SCA-25B · Visits (этот браузер): <b id="visits">0</b></footer>
+<div id="toast" class="toast" hidden></div>
+<dialog id="dlg"><form method="dialog" id="form"><h3 id="dlgTitle">Задача</h3>
+  <label>Название<input name="title" required maxlength="100"></label>
+  <label>Дата<input type="date" name="date" required></label>
+  <label>Начало<input type="time" name="startTime"></label>
+  <label>Конец<input type="time" name="endTime"></label>
+  <label>Раздел<select name="category"></select></label>
+  <label>Расход (сом)<input type="number" name="expense" min="0"></label>
+  <div class="row"><button class="btn pink" value="ok">Сохранить</button><button class="btn" value="cancel" formnovalidate>Отмена</button></div>
+</form></dialog>
+<dialog id="catDlg"><form method="dialog" id="catForm"><h3>Свой раздел</h3>
+  <label>Название<input name="name" required maxlength="30"></label>
+  <label>Описание для AI<textarea name="desc" maxlength="200"></textarea></label>
+  <div class="row"><button class="btn pink" value="ok">Сохранить</button><button class="btn" value="cancel" formnovalidate>Отмена</button></div>
+</form></dialog>
+<script type="module" src="js/app.js"></script>
+</body></html>
