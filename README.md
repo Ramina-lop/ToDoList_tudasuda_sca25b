@@ -6,6 +6,8 @@
 **Автор:** Ramina Zununova · **Группа:** SCA-25B · **Колледж:** Ala-Too IT&Business College · **Дисциплина:** Web Programming
 
 🌐 **Живая версия:** https://ramina-lop.github.io/ToDoList_tudasuda_sca25b/
+🌐 **Figma:** https://www.figma.com/design/yn2FldX54LZc34Mq4bi3a5/Untitled?node-id=0-1&t=FUqNzYml7TvdwRjr-1
+🌐 **Презентация:** https://canva.link/9d2ogkqjazotfl4
 
 ---
 
